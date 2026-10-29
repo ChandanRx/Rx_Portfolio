@@ -12,17 +12,17 @@ import { Card, CardDescription, CardHeader, CardTitle } from './ui/card'
 const blogsData = [
   {
     id: 1,
-    title: "Why is JavaScript important before learning React JS ?",
-    description: "If you're planning to learn React JS, it's important to first understand why JavaScript plays such a....",
-    image: "/blog/blog1.jpg",
-    link: "https://rx-blogs.vercel.app/blog/688f648519bbcac0dd8564c8" 
+    title: "When AI Builds Everything, Design Makes It Different.",
+    description: "The easier it becomes to build digital products with AI, the harder it becomes to make them feel different. Why intentional UI and UX design matter more than ever.",
+    image: "/blog/when-ai-builds-everything.jpg",
+    link: "/blogs/when-ai-builds-everything-design-makes-it-different" 
   },
   {
     id: 2,
-    title: "Why Next.js Offers More Features Than React.js ?",
-    description: "When comparing Next.js and React.js, it’s important to remember that both serve different purposes...",
-    image: "/blog/blog2.png",
-    link: "https://rx-blogs.vercel.app/blog/6890dfa811d08d545b1d5ffd"            
+    title: "If AI Can Build Your Frontend, What Exactly Makes You Valuable?",
+    description: "When AI can generate interfaces in minutes, the value of an engineer shifts from writing UI components to deep backend architecture, system design, and solving hard engineering problems.",
+    image: "/blog/if-ai-can-build-your-frontend.jpg",
+    link: "/blogs/if-ai-can-build-your-frontend-what-makes-you-valuable"            
   },
   {
     id: 3,
@@ -50,7 +50,7 @@ const blogsData = [
 
 const Blogs = () => {
   return (
-    <section className="py-20">
+    <section className="py-20" id="blogs">
       <div className="max-w-screen-xl mx-auto px-4">
          <h2 className="text-3xl md:text-4xl font-bold relative w-max flex items-center justify-between gap-x-3 before:bg-[image:url('/dots-light.svg')] dark:before:bg-[image:url('/dots-dark.svg')] before:bg-no-repeat before:bg-center before:w-[24px] before:h-[24px] mb-10 md:mb-14 text-center mx-auto">
           Blogs
@@ -70,22 +70,27 @@ const Blogs = () => {
         >
           {blogsData.map((blog, index) => (
   <SwiperSlide key={index}>
-    <Link href={blog.link} className="block h-full">
-      <Card className="rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 bg-[#fefbac] dark:bg-[#121212] h-full flex flex-col cursor-pointer">
-        <CardHeader className="p-0">
+    <Link
+      href={blog.link}
+      target={blog.link.startsWith('http') ? '_blank' : '_self'}
+      rel={blog.link.startsWith('http') ? 'noopener noreferrer' : undefined}
+      className="block h-full"
+    >
+      <Card className="rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 bg-[#fefbac] dark:bg-[#121212] dark:border-white/10 h-full flex flex-col cursor-pointer group">
+        <CardHeader className="p-0 overflow-hidden">
           <Image
             src={blog.image}
             alt={blog.title}
             width={500}
             height={250}
-            className="w-full h-[200px] object-cover"
+            className="w-full h-[200px] object-cover transition-transform duration-500 group-hover:scale-105"
           />
         </CardHeader>
         <div className="p-5 flex flex-col justify-between flex-grow">
-          <CardTitle className="text-lg md:text-xl font-semibold mb-2">
+          <CardTitle className="text-lg md:text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
             {blog.title}
           </CardTitle>
-          <CardDescription className="text-sm text-gray-600 dark:text-gray-300">
+          <CardDescription className="text-sm text-gray-600 dark:text-gray-300 line-clamp-3">
             {blog.description}
           </CardDescription>
         </div>

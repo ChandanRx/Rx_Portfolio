@@ -27,13 +27,13 @@ const Hero = () => {
           {/* LEFT TEXT CONTENT */}
           <div className='text-center xl:text-left flex flex-col items-center xl:items-start max-w-xl mx-auto xl:mx-0'>
             <div className='text-sm uppercase font-semibold mb-4 text-primary tracking-[4px]'>
-              Fullstack Developer
+              MERN Stack Developer
             </div>
             <h1 className='text-4xl md:text-5xl xl:text-[64px] xl:leading-[70px] tracking-[-1px] md:tracking-[-2px] font-bold'>
               Hello, My Name is Chandan Pargi
             </h1>
             <p className='text-base md:text-lg text-muted-foreground mt-4 font-light mb-8'>
-              Passionate about building fullstack web applications using React, Node, and MongoDB. I turn complex problems into elegant solutions with clean code and beautiful UI.
+              MERN Stack Developer with hands-on experience building full-stack web applications using MongoDB, Express.js, React.js, Node.js, and Next.js. Skilled in NestJS, PostgreSQL, Prisma, REST APIs, authentication, and real-time features.
             </p>
 
             <div className='flex flex-col gap-y-3 md:flex-row gap-x-3 mx-auto xl:mx-0 mb-12'>
@@ -42,9 +42,11 @@ const Hero = () => {
                   Contact Me <Send size={18} />
                 </Button>
               </Link>
-              <Button variant="secondary" className="gap-x-2 cursor-pointer text-white">
-                Download CV <Download size={18} />
-              </Button>
+              <Link href="/contact">
+                <Button variant="secondary" className="gap-x-2 cursor-pointer text-white">
+                  Get In Touch <Download size={18} />
+                </Button>
+              </Link>
             </div>
 
             <Socials

@@ -23,7 +23,7 @@ const Header = () => {
   return (
     <header
       className={`${
-        header ? "py-4 bg-card shadow-lg dark:bg-card" : "py-6 bg-transparent"
+        header ? "py-4 bg-card/95 dark:bg-black/90 backdrop-blur-md shadow-lg border-b border-border/50" : "py-6 bg-transparent"
       } sticky top-0 z-30 transition-all`}
     >
       <div className="max-w-screen-xl mx-auto px-4">

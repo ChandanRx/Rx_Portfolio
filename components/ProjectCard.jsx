@@ -9,7 +9,7 @@ const ProjectCard = ({ projects }) => {
     return (
         <Card className="bg-white dark:bg-background group overflow-hidden relative p-0">
             <CardHeader className="p-0">
-                <div className="relative w-full h-[280px] flex justify-center items-end bg-[#fefbac] dark:bg-secondary/40 xl:bg-[url('/work/project-bg-light.png')] xl:bg-[110%] xl:bg-no-repeat overflow-hidden">
+                <div className="relative w-full h-[280px] flex justify-center items-end bg-[#fefbac] dark:bg-[#121212] xl:bg-[url('/work/project-bg-light.png')] dark:xl:bg-[url('/work/project-bg-dark.png')] xl:bg-[110%] xl:bg-no-repeat overflow-hidden">
 
                     <Badge className="uppercase text-sm font-medium absolute top-4 left-4 z-10">
                         {projects.category}

@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Chandan Pargi",
-  description: "Fullstack web developer with strong experties in Javascript",
+  title: "Chandan Pargi | MERN Stack Developer",
+  description: "MERN Stack Developer experienced in React.js, Next.js, Node.js, Express.js, MongoDB, NestJS, and PostgreSQL.",
 };
 
 export default function RootLayout({ children }) {
@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased overflow-x-hidden`}
       >
 
-        <ThemeProvider attribute="class" defaultTheme='light'>
+        <ThemeProvider attribute="class" defaultTheme="dark">
           <Header />
           {children}
           <Footer />

@@ -5,10 +5,18 @@ import React, { useState } from 'react'
 
 const projectData = [
   {
+    image: '/work/3.png',
+    category: 'Next.js',
+    name: 'Plays Go — Sports Matchmaking',
+    description: 'Location-based sports platform with radius search, dynamic posts, real-time Socket.IO chat, JWT/OAuth, and Razorpay.',
+    link: 'https://playsgo.vercel.app',
+    github: 'https://github.com/ChandanRx/Rx_PlaysGo'
+  },
+  {
     image: '/work/1.png',
     category: 'MERN Stack',
-    name: 'Alpha School Sports Portal',
-    description: 'Manage student registrations, teams, and sports events with admin approval and gallery.',
+    name: 'Alpha Sports Management Portal',
+    description: 'Full-stack sports management portal for student registrations, events, JWT role-based auth, Multer/Cloudinary, and dynamic rosters.',
     link: 'https://alphaschool-theta.vercel.app/',
     github: 'https://github.com/ChandanRx/Rx-Alphaschool-Portal'
   },
@@ -19,14 +27,6 @@ const projectData = [
     description: 'A blogging platform for sharing articles, tutorials, and project updates.',
     link: 'https://rx-blogs.vercel.app/',
     github: 'https://github.com/ChandanRx/Rx_Blogs_MERN'
-  },
-  {
-    image: '/work/3.png',
-    category: 'Next.js',
-    name: 'PlaysGo',
-    description: 'A platform to find players for your favorite games or post requests for players',
-    link: 'https://playsgo.vercel.app',
-    github: 'https://github.com/ChandanRx/Rx_PlaysGo'
   },
   {
     image: '/work/2.png',

@@ -9,22 +9,22 @@ import {
 
 const ServiceData = [
   {
-    icon: <GanttChartSquare size={72} strokeWidth={0.8} />,
-    title: "Web Design",
+    icon: <Blocks size={68} strokeWidth={0.8} />,
+    title: "Full-Stack Web Apps",
     description:
-      "Crafting visually appealing, user-friendly designs that enhance user experience and brand identity.",
+      "End-to-end web applications built with React.js, Next.js, Node.js, and MongoDB with modern state management and responsive UI.",
   },
   {
-    icon: <Blocks size={72} strokeWidth={0.8} />,
-    title: "Web Development",
+    icon: <GanttChartSquare size={68} strokeWidth={0.8} />,
+    title: "Backend & REST APIs",
     description:
-      "Building responsive and scalable websites using modern technologies for smooth performance and functionality.",
+      "Robust RESTful APIs, microservices, and database modeling using Express.js, NestJS, PostgreSQL, MySQL, and Prisma ORM.",
   },
   {
-    icon: <Gem size={72} strokeWidth={0.8} />,
-    title: "App Development",
+    icon: <Gem size={68} strokeWidth={0.8} />,
+    title: "Real-Time & SaaS Platforms",
     description:
-      "Creating fast, reliable, and engaging mobile or web applications tailored to your business needs.",
+      "Scalable platforms featuring real-time chat with Socket.IO, Supabase, Cloudinary asset uploads, and Razorpay payment integration.",
   },
 ];
 
@@ -40,11 +40,11 @@ const Services = () => {
           {ServiceData.map((item, index) => (
             <Card
               key={index}
-              className="w-full max-w-[424px] bg-white dark:bg-background dark:shadow-sm h-[300px] flex flex-col justify-center items-center relative text-center " 
+              className="w-full max-w-[424px] bg-white dark:bg-[#121212] dark:border-white/10 dark:shadow-sm h-[300px] flex flex-col justify-center items-center relative text-center " 
             >
               {/* Slightly lower header icon */}
               <CardHeader className="absolute left-1/2 -translate-x-1/2 -top-[48px] text-primary">
-                <div className="w-[96px] h-[96px] rounded-full bg-white dark:bg-background flex justify-center items-center shadow-md">
+                <div className="w-[96px] h-[96px] rounded-full bg-white dark:bg-[#161616] dark:border dark:border-white/10 flex justify-center items-center shadow-md">
                   {item.icon}
                 </div>
               </CardHeader>
