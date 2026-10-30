@@ -5,6 +5,7 @@ import { ArrowLeft, Clock, Calendar, Sparkles } from "lucide-react"
 import { getBlogBySlug, blogsData } from "@/lib/blogsData"
 import ArticleAiDesign from "@/components/blog/ArticleAiDesign"
 import ArticleAiFrontend from "@/components/blog/ArticleAiFrontend"
+import ArticleSkillsTomorrow from "@/components/blog/ArticleSkillsTomorrow"
 
 export async function generateMetadata({ params }) {
   const { slug } = await params
@@ -103,13 +104,11 @@ export default async function BlogPostPage({ params }) {
           />
         </div>
 
-        {/* Lead Quote */}
+        {/* Lead Excerpt */}
         {blog.excerpt && (
-          <div className="p-6 md:p-8 rounded-2xl bg-muted/40 dark:bg-[#121212] border-l-4 border-primary border-border/80 mb-12 shadow-sm">
-            <p className="text-lg md:text-xl font-medium italic leading-relaxed text-foreground/90">
-              &ldquo;{blog.excerpt}&rdquo;
-            </p>
-          </div>
+          <p className="text-lg md:text-xl font-medium italic leading-relaxed text-foreground/90 mb-10">
+            &ldquo;{blog.excerpt}&rdquo;
+          </p>
         )}
 
         {/* Dynamic Article Content */}
@@ -117,6 +116,8 @@ export default async function BlogPostPage({ params }) {
           <ArticleAiFrontend />
         ) : slug === "when-ai-builds-everything-design-makes-it-different" ? (
           <ArticleAiDesign />
+        ) : slug === "your-current-skills-might-not-be-enough-for-tomorrow" ? (
+          <ArticleSkillsTomorrow />
         ) : (
           <div className="space-y-4">
             <p className="text-lg leading-relaxed">{blog.description}</p>

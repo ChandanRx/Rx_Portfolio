@@ -26,10 +26,10 @@ const blogsData = [
   },
   {
     id: 3,
-    title: "React vs React Native — What’s the Difference?",
-    description: "React and React Native are two powerful tools created by Meta (formerly Facebook) that allow",
-    image: "/blog/blog3.png",
-    link: "https://rx-blogs.vercel.app/blog/68932bd47106b9e21f4ebb13" 
+    title: "Your Current Skills Might Not Be Enough for Tomorrow.",
+    description: "The biggest mistake developers can make right now is assuming that the skills that helped them get started will automatically keep them relevant in the future. How to stay ahead in the AI era.",
+    image: "/blog/your-current-skills-might-not-be-enough.jpg",
+    link: "/blogs/your-current-skills-might-not-be-enough-for-tomorrow" 
   },
   {
     id: 4,

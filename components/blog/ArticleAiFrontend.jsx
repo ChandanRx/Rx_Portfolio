@@ -66,7 +66,7 @@ export default function ArticleAiFrontend() {
           <p>
             One understands how the application works. The other may understand only how to make it look like it works. And AI is putting increasing pressure on that second category.
           </p>
-          <div className="p-4 rounded-xl bg-muted/60 dark:bg-[#141414] border border-border space-y-1.5 text-sm">
+          <div className="space-y-1.5 py-1 text-sm md:text-base">
             <div>• Need a dashboard? <span className="text-primary font-medium">Generate it.</span></div>
             <div>• Need a responsive landing page? <span className="text-primary font-medium">Generate it.</span></div>
             <div>• Need a form with validation, a sidebar, charts, tables, and modals? <span className="text-primary font-medium">AI can build those too.</span></div>
@@ -74,9 +74,9 @@ export default function ArticleAiFrontend() {
           <p>
             Of course, the generated code might contain bugs, accessibility problems, unnecessary complexity, or poor design decisions. It still needs to be reviewed and tested. But the barrier to producing a reasonably polished interface has dropped significantly.
           </p>
-          <div className="p-4 rounded-xl bg-primary/10 border border-primary/25 text-foreground font-semibold">
+          <p className="font-semibold text-foreground text-lg md:text-xl">
             If your only competitive advantage is that you can manually build what AI can generate, you need a better competitive advantage.
-          </div>
+          </p>
           <p>
             Your job is not to compete with AI at typing code. Your job is to develop the judgment to know what should be built, how it should work, and whether it is actually correct.
           </p>
@@ -107,7 +107,7 @@ export default function ArticleAiFrontend() {
               "How do you know the application can handle ten thousand concurrent users?",
               "How do you investigate a production issue when everything works on your local machine?"
             ].map((q, idx) => (
-              <div key={idx} className="p-3.5 rounded-xl bg-card border border-border flex items-start gap-3">
+              <div key={idx} className="py-2 flex items-start gap-3">
                 <AlertTriangle size={18} className="text-amber-500 shrink-0 mt-0.5" />
                 <span className="text-sm font-medium text-foreground/90">{q}</span>
               </div>
@@ -137,51 +137,55 @@ export default function ArticleAiFrontend() {
             The backend is not simply a place where you write CRUD APIs and connect a database. It&apos;s where you define the rules that protect your application and determine how it behaves.
           </p>
 
-          <div className="grid sm:grid-cols-2 gap-4 my-4">
-            <div className="p-4 rounded-xl bg-card border border-border">
+          <div className="grid sm:grid-cols-2 gap-6 my-6">
+            <div className="py-2">
+              <div className="w-8 h-0.5 bg-primary mb-3" />
               <div className="flex items-center gap-2 text-primary font-bold mb-2">
                 <Lock size={18} />
-                <span>Authentication & AuthZ</span>
+                <span className="text-foreground font-semibold text-base">Authentication & AuthZ</span>
               </div>
-              <p className="text-xs text-muted-foreground leading-relaxed">
+              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                 Making a login form is simple. Building secure session management, refresh tokens, token expiration, authorization, rate limiting, and vulnerability defense is the real challenge.
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-card border border-border">
+            <div className="py-2">
+              <div className="w-8 h-0.5 bg-primary mb-3" />
               <div className="flex items-center gap-2 text-primary font-bold mb-2">
                 <Activity size={18} />
-                <span>Payment Consistency</span>
+                <span className="text-foreground font-semibold text-base">Payment Consistency</span>
               </div>
-              <p className="text-xs text-muted-foreground leading-relaxed">
+              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                 Calling a payment API is easy. Ensuring orders aren&apos;t duplicated, webhook retries are idempotent, and ledger states remain consistent across failures is engineering.
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-card border border-border">
+            <div className="py-2">
+              <div className="w-8 h-0.5 bg-primary mb-3" />
               <div className="flex items-center gap-2 text-primary font-bold mb-2">
                 <Database size={18} />
-                <span>Databases & Integrity</span>
+                <span className="text-foreground font-semibold text-base">Databases & Integrity</span>
               </div>
-              <p className="text-xs text-muted-foreground leading-relaxed">
+              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                 Fetching rows is basic. Understanding indexing, transactions, isolation levels, query execution plans, locking, and connection pooling protects application scale.
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-card border border-border">
+            <div className="py-2">
+              <div className="w-8 h-0.5 bg-primary mb-3" />
               <div className="flex items-center gap-2 text-primary font-bold mb-2">
                 <Cpu size={18} />
-                <span>Performance & Caching</span>
+                <span className="text-foreground font-semibold text-base">Performance & Caching</span>
               </div>
-              <p className="text-xs text-muted-foreground leading-relaxed">
+              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                 Adding cache might speed up an endpoint, but invalidating it correctly and avoiding cross-user data leakage is critical to prevent dangerous bugs.
               </p>
             </div>
           </div>
 
-          <div className="p-4 rounded-xl bg-card border border-border font-semibold text-foreground">
+          <p className="font-semibold text-foreground text-lg">
             The backend isn&apos;t valuable because it&apos;s harder to write. It&apos;s valuable because the decisions behind it affect the correctness, security, reliability, and scalability of the entire product.
-          </div>
+          </p>
         </div>
       </section>
 
@@ -259,17 +263,14 @@ export default function ArticleAiFrontend() {
               desc: "Docker fundamentals, CI/CD pipelines, structured logging, monitoring, metrics, zero-downtime database migrations, and failure recovery."
             }
           ].map((item, idx) => (
-            <div key={idx} className="p-4 rounded-xl bg-card border border-border flex items-start gap-4">
-              <div className="w-8 h-8 rounded-lg bg-primary/10 border border-primary/20 text-primary font-mono font-bold flex items-center justify-center shrink-0 text-sm">
-                L{idx + 1}
+            <div key={idx} className="py-3">
+              <div className="w-8 h-0.5 bg-primary mb-2.5" />
+              <div className="flex flex-wrap items-center gap-2 mb-1.5">
+                <span className="text-xs font-mono font-bold text-primary">L{idx + 1}</span>
+                <h4 className="font-bold text-base text-foreground">{item.layer}</h4>
+                <span className="text-[10px] px-2.5 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/25 font-semibold">{item.badge}</span>
               </div>
-              <div>
-                <div className="flex items-center gap-2 mb-1">
-                  <h4 className="font-bold text-base text-foreground">{item.layer}</h4>
-                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-secondary text-primary font-medium">{item.badge}</span>
-                </div>
-                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-              </div>
+              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -288,9 +289,9 @@ export default function ArticleAiFrontend() {
           <p>
             Don&apos;t jump straight into microservices because they sound advanced. A well-designed monolith is often a much better engineering decision than a poorly designed distributed system.
           </p>
-          <div className="p-4 rounded-xl bg-card border border-border font-semibold text-primary">
+          <p className="font-semibold text-primary text-lg">
             Real system design is not about using the most complicated technology. It&apos;s about making the right trade-offs for the problem you&apos;re solving.
-          </div>
+          </p>
         </div>
       </section>
 
@@ -305,9 +306,9 @@ export default function ArticleAiFrontend() {
             I&apos;m not going to tell you to stop using AI. That would be pointless. AI can explain unfamiliar concepts, generate boilerplate, write tests, review code, suggest optimizations, and accelerate debugging.
           </p>
           <p className="font-semibold text-foreground">Use it. But change how you use it.</p>
-          <div className="p-4 rounded-xl bg-primary/10 border border-primary/25 text-foreground font-bold">
+          <p className="text-foreground font-bold text-lg md:text-xl">
             Never let AI write code that you&apos;re unwilling to take responsibility for.
-          </div>
+          </p>
           <p>
             You don&apos;t need to memorize every line it generates. You do need to understand the important behavior, risks, assumptions, and failure modes of the code you ship.
           </p>
@@ -324,26 +325,29 @@ export default function ArticleAiFrontend() {
           Tutorials are useful, but watching someone build a backend is not the same as being able to design one yourself. Build projects that expose you to real engineering problems:
         </p>
 
-        <div className="grid sm:grid-cols-3 gap-4 my-4">
-          <div className="p-4 rounded-xl bg-card border border-border">
-            <h4 className="font-bold text-sm text-primary mb-2">1. E-commerce Backend</h4>
-            <ul className="text-xs text-muted-foreground space-y-1.5 list-disc pl-4">
+        <div className="grid sm:grid-cols-3 gap-6 my-6">
+          <div className="py-2">
+            <div className="w-8 h-0.5 bg-primary mb-3" />
+            <h4 className="font-bold text-base text-foreground mb-2">1. E-commerce Backend</h4>
+            <ul className="text-xs sm:text-sm text-muted-foreground space-y-1.5 list-disc pl-4">
               <li>Handle simultaneous purchases of the last item.</li>
               <li>Make webhook processing safe and idempotent.</li>
               <li>Prevent order tampering and duplicate checkouts.</li>
             </ul>
           </div>
-          <div className="p-4 rounded-xl bg-card border border-border">
-            <h4 className="font-bold text-sm text-primary mb-2">2. Invoice & Billing System</h4>
-            <ul className="text-xs text-muted-foreground space-y-1.5 list-disc pl-4">
+          <div className="py-2">
+            <div className="w-8 h-0.5 bg-primary mb-3" />
+            <h4 className="font-bold text-base text-foreground mb-2">2. Invoice & Billing System</h4>
+            <ul className="text-xs sm:text-sm text-muted-foreground space-y-1.5 list-disc pl-4">
               <li>Keep financial calculations strictly consistent.</li>
               <li>Generate unique sequential invoice numbers.</li>
               <li>Generate PDFs using asynchronous worker queues.</li>
             </ul>
           </div>
-          <div className="p-4 rounded-xl bg-card border border-border">
-            <h4 className="font-bold text-sm text-primary mb-2">3. Community App at Scale</h4>
-            <ul className="text-xs text-muted-foreground space-y-1.5 list-disc pl-4">
+          <div className="py-2">
+            <div className="w-8 h-0.5 bg-primary mb-3" />
+            <h4 className="font-bold text-base text-foreground mb-2">3. Community App at Scale</h4>
+            <ul className="text-xs sm:text-sm text-muted-foreground space-y-1.5 list-disc pl-4">
               <li>High-volume feed pagination and caching.</li>
               <li>Object storage media processing and uploads.</li>
               <li>Rate limiting, spam prevention, and monitoring.</li>
@@ -375,25 +379,28 @@ export default function ArticleAiFrontend() {
           <span className="text-primary font-mono text-xl md:text-2xl">10.</span>
           A Practical 90-Day Roadmap
         </h2>
-        <div className="grid sm:grid-cols-3 gap-4 my-4">
-          <div className="p-4 rounded-xl bg-card border border-border">
+        <div className="grid sm:grid-cols-3 gap-6 my-6">
+          <div className="py-2">
+            <div className="w-8 h-0.5 bg-primary mb-3" />
             <div className="text-xs font-mono font-bold text-primary mb-1">DAYS 1–30</div>
-            <h4 className="font-bold text-sm text-foreground mb-2">Fundamentals</h4>
-            <p className="text-xs text-muted-foreground leading-relaxed">
+            <h4 className="font-bold text-base text-foreground mb-1.5">Fundamentals</h4>
+            <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
               TypeScript, Node.js, HTTP, REST APIs, PostgreSQL, and raw SQL. Build clean auth, validation, relationships, pagination, and error handling.
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-card border border-border">
+          <div className="py-2">
+            <div className="w-8 h-0.5 bg-primary mb-3" />
             <div className="text-xs font-mono font-bold text-primary mb-1">DAYS 31–60</div>
-            <h4 className="font-bold text-sm text-foreground mb-2">Reliability & Security</h4>
-            <p className="text-xs text-muted-foreground leading-relaxed">
+            <h4 className="font-bold text-base text-foreground mb-1.5">Reliability & Security</h4>
+            <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
               Integration tests, transactions, structured logging, rate limiting, and secure authorization. Debug slow queries and introduce Redis queues.
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-card border border-border">
+          <div className="py-2">
+            <div className="w-8 h-0.5 bg-primary mb-3" />
             <div className="text-xs font-mono font-bold text-primary mb-1">DAYS 61–90</div>
-            <h4 className="font-bold text-sm text-foreground mb-2">Production & Design</h4>
-            <p className="text-xs text-muted-foreground leading-relaxed">
+            <h4 className="font-bold text-base text-foreground mb-1.5">Production & Design</h4>
+            <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
               Deploy your app, add monitoring, automated testing, simulate server failures, test concurrent load, and document architectural decisions.
             </p>
           </div>
@@ -414,7 +421,7 @@ export default function ArticleAiFrontend() {
         <p>
           In a world where generating code is becoming easier, the real advantage isn&apos;t simply knowing how to write it. It&apos;s knowing <span className="text-primary font-semibold">what to build, why it should work, how it can fail, and how to make it reliable.</span>
         </p>
-        <div className="p-6 rounded-2xl bg-secondary dark:bg-[#141414] border border-border my-6">
+        <div className="my-6">
           <p className="text-xl md:text-2xl font-bold text-foreground">
             Don&apos;t just become better at generating applications. Become better at engineering them.
           </p>
