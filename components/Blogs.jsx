@@ -14,21 +14,21 @@ const blogsData = [
     id: 1,
     title: "When AI Builds Everything, Design Makes It Different.",
     description: "The easier it becomes to build digital products with AI, the harder it becomes to make them feel different. Why intentional UI and UX design matter more than ever.",
-    image: "/blog/when-ai-builds-everything.jpg",
+    image: "/blog/when-ai-builds-everything-cartoon.jpg",
     link: "/blogs/when-ai-builds-everything-design-makes-it-different" 
   },
   {
     id: 2,
     title: "If AI Can Build Your Frontend, What Exactly Makes You Valuable?",
     description: "When AI can generate interfaces in minutes, the value of an engineer shifts from writing UI components to deep backend architecture, system design, and solving hard engineering problems.",
-    image: "/blog/if-ai-can-build-your-frontend.jpg",
+    image: "/blog/if-ai-can-build-your-frontend-cartoon.jpg",
     link: "/blogs/if-ai-can-build-your-frontend-what-makes-you-valuable"            
   },
   {
     id: 3,
     title: "Your Current Skills Might Not Be Enough for Tomorrow.",
     description: "The biggest mistake developers can make right now is assuming that the skills that helped them get started will automatically keep them relevant in the future. How to stay ahead in the AI era.",
-    image: "/blog/your-current-skills-might-not-be-enough.jpg",
+    image: "/blog/your-current-skills-cartoon.jpg",
     link: "/blogs/your-current-skills-might-not-be-enough-for-tomorrow" 
   },
   {

@@ -9,41 +9,7 @@ import 'swiper/css/pagination'
 
 import { Pagination } from 'swiper/modules'
 import ProjectCard from './ProjectCard'
-
-const projectData = [
-  {
-    image: '/work/3.png',
-    category: 'Next.js / NestJS',
-    name: 'Plays Go — Sports Matchmaking',
-    description: 'Location-based sports platform with radius search, dynamic posts, real-time Socket.IO chat, JWT/OAuth, and Razorpay.',
-    link: 'https://playsgo.vercel.app',
-    github: 'https://github.com/ChandanRx/Rx_PlaysGo'
-  },
-  {
-    image: '/work/1.png',
-    category: 'MERN Stack',
-    name: 'Alpha Sports Management Portal',
-    description: 'Full-stack sports portal for student registrations, event records, JWT role-based auth, Multer/Cloudinary, and dynamic team rosters.',
-    link: 'https://alphaschool-theta.vercel.app/',
-    github: 'https://github.com/ChandanRx/Rx-Alphaschool-Portal'
-  },
-  {
-    image: '/work/10.png',
-    category: 'React.js / MERN',
-    name: 'Rx Blogs Platform',
-    description: 'A full-stack blogging platform for sharing articles, tutorials, and project updates with responsive reading experience.',
-    link: 'https://rx-blogs.vercel.app/',
-    github: 'https://github.com/ChandanRx/Rx_Blogs_MERN'
-  },
-  {
-    image: '/work/2.png',
-    category: 'React.js',
-    name: 'BrewBlend Coffee Experience',
-    description: 'A stylish modern coffee shop frontend with animated navbar and interactive UI using Framer Motion and Tailwind.',
-    link: 'https://brewblend.vercel.app/',
-    github: 'https://github.com/ChandanRx/BrewBlend'
-  },
-]
+import { featuredProjects } from '@/lib/projectsData'
 
 
 const Work = () => {
@@ -75,8 +41,8 @@ const Work = () => {
             modules={[Pagination]}
             pagination={{ clickable: true }}
           >
-            {projectData.map((projects, index) => (
-              <SwiperSlide key={index}>
+            {featuredProjects.map((projects, index) => (
+              <SwiperSlide key={projects.slug || index}>
                 <ProjectCard projects={projects} />
               </SwiperSlide>
             ))}

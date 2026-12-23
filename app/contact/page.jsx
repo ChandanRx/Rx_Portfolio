@@ -23,9 +23,7 @@ const Contact = () => {
           <div className='flex flex-col gap-y-4 xl:gap-y-14 mb-12 xl:mb-24 text-base xl:text-lg'>
             <div className='flex items-center gap-x-8'>
               <MailIcon size={18} className='text-primary' />
-              <a href="mailto:chandanpargi013@gmail.com" className="hover:text-primary transition-colors">
-                chandanpargi013@gmail.com
-              </a>
+              <span>Direct message via contact form</span>
             </div>
 
             <div className='flex items-center gap-x-8'>
